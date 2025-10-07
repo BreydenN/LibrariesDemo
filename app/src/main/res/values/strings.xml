@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">UsingLibraries</string>
+    <string name="nombre_del_producto">Nombre del producto</string>
+    <string name="descripci_n_del_producto">Descripción del Producto</string>
+</resources>
